@@ -1,0 +1,13 @@
+person_id,age,weight_kg,cholesterol,smoker,activity_level,risk_score
+P001,24,61,174,No,High,18
+P002,31,74,198,No,Medium,29
+P003,42,89,236,Yes,Low,61
+P004,35,78,210,No,Medium,38
+P005,57,96,258,Yes,Low,78
+P006,29,68,182,No,High,24
+P007,63,103,272,Yes,Low,86
+P008,47,84,225,No,Low,55
+P009,38,72,190,No,High,31
+P010,51,91,244,Yes,Medium,67
+P011,27,64,169,No,High,20
+P012,45,87,231,Yes,Medium,58
