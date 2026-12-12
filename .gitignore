@@ -7,3 +7,5 @@ streamlit-error.log
 .artifact_work/
 outputs/
 .DS_Store
+
+.env
